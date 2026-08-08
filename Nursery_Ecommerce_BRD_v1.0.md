@@ -1,5 +1,9 @@
 # Business Requirements Document
 
+> **SUPERSEDED.** This v1.0 draft is retained for history only.  
+> **Use instead:** [`Nursery_Ecommerce_BRD_v1.1.md`](./Nursery_Ecommerce_BRD_v1.1.md) and the build contract [`Nursery_Ecommerce_PRD_v1.0.md`](./Nursery_Ecommerce_PRD_v1.0.md).  
+> Do not implement from this file — inventory, roles, out-of-valley, combos and several other decisions changed in v1.1.
+
 ## Mobile-First Nursery E-Commerce Website & Operations Platform
 
 **Version:** 1.0  
